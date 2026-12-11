@@ -99,6 +99,12 @@
   .help-card h3{font-size:18px;font-weight:700}
   .help-card p{font-size:14px;color:var(--ink-2);margin-top:4px}
 
+  .player{position:relative;padding-top:56.25%;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#000}
+  .player iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;display:block}
+  .video-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;font-size:13px;color:var(--ink-3)}
+  .video-foot a{color:var(--accent);font-weight:500}
+  .video-foot a:hover{text-decoration:underline}
+
   footer{border-top:1px solid var(--line);padding:36px 0 56px}
   .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:13px;color:var(--ink-3)}
   .foot .links{display:flex;gap:18px}
@@ -118,6 +124,7 @@
   <div class="nav-in">
     <div class="brand"><span class="dot"></span><span>麦克风放音工具</span><span class="sub">B站MC小游戏</span></div>
     <div class="nav-links">
+      <a href="#video">演示视频</a>
       <a href="#update">本次更新</a>
       <a href="#download">下载</a>
       <a href="#versions">全部版本</a>
@@ -147,6 +154,24 @@
     </div>
   </div>
 </header>
+
+<section id="video">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>先看视频，再看说明</h2>
+      <p>B 站演示视频《音频小工具使用方法》，从第一次打开到成功让对方听见，全过程走一遍。</p>
+    </div>
+    <div class="player">
+      <iframe src="https://player.bilibili.com/player.html?bvid=BV1MskDz7E77&page=1&high_quality=1&danmaku=0&autoplay=0"
+              scrolling="no" frameborder="0" framespacing="0" allowfullscreen="true"
+              title="音频小工具使用方法"></iframe>
+    </div>
+    <div class="video-foot">
+      <span>播放器加载不出来时，直接去 B 站看：<a href="https://www.bilibili.com/video/BV1MskDz7E77/" target="_blank" rel="noopener">BV1MskDz7E77</a></span>
+      <span>作者：B站MC小游戏</span>
+    </div>
+  </div>
+</section>
 
 <section id="update">
   <div class="wrap">
@@ -268,6 +293,7 @@
   <div class="wrap foot">
     <div>麦克风放音工具 · B站MC小游戏 / CCB　|　v1.0 ~ v100.10.8 均为 Alpha</div>
     <div class="links">
+      <a href="#video">演示视频</a>
       <a href="#download">下载</a>
       <a href="#versions">全部版本</a>
       <a href="help.html">帮助文档</a>
